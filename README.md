@@ -1,0 +1,2 @@
+# https_connectivity_test
+测试HTTPS的网络连通性
